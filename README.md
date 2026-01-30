@@ -1,0 +1,1 @@
+# Davide-Crotti-verifica-intermedia
